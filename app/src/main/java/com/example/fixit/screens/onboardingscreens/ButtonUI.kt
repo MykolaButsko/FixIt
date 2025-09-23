@@ -1,0 +1,42 @@
+package com.example.fixit.screens.onboardingscreens
+
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.TextStyle
+import com.example.fixit.ui.theme.BluePrimary
+import com.example.fixit.ui.theme.Dimens
+import com.example.fixit.ui.theme.FixItTypography
+
+@Composable
+fun ButtonUI(
+    text: String = "Next",
+    backgroundColor: Color = BluePrimary,
+    textColor: Color = Color.White,
+    textStyle: TextStyle = FixItTypography.labelLarge,
+    onClick: () -> Unit
+) {
+    Button(
+        onClick = onClick,
+        colors = ButtonDefaults.buttonColors(
+            containerColor = backgroundColor,
+            contentColor = textColor
+        ),
+        shape = RoundedCornerShape(Dimens.cornerShape),
+        modifier = Modifier
+            .height(Dimens.buttonHeight)
+            .width(Dimens.buttonWidth)
+    ) {
+        Text(
+            text = text,
+            style = textStyle,
+            color = textColor
+        )
+    }
+}
