@@ -40,7 +40,7 @@ fun FixItTheme(
 
     MaterialTheme(
         colorScheme = colors,
-        typography = Typography,
+        typography = FixItTypography,
         content = content
     )
 }
