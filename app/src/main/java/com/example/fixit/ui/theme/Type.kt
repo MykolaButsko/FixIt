@@ -18,33 +18,40 @@ val provider = GoogleFont.Provider(
 
 val fontName = GoogleFont("Mulish")
 
-val fontFamily = FontFamily(
+val MulishFontFamily = FontFamily(
     Font(googleFont = fontName, fontProvider = provider, weight = FontWeight.Light),
     Font(googleFont = fontName, fontProvider = provider, weight = FontWeight.Normal),
     Font(googleFont = fontName, fontProvider = provider, weight = FontWeight.Bold)
 )
 
 // Set of Material typography styles to start with
-val Typography = Typography(
+val FixItTypography = Typography(
     bodyLarge = TextStyle(
-        fontFamily = FontFamily.Default,
+        fontFamily = MulishFontFamily,
         fontWeight = FontWeight.Bold,
-        fontSize = 30.sp,
-        lineHeight = 24.sp,
+        fontSize = 22.sp,
+        lineHeight = 30.sp,
         letterSpacing = 0.5.sp
     ),
-    titleLarge = TextStyle(
-        fontFamily = FontFamily.Default,
+    bodyMedium = TextStyle(
+        fontFamily = MulishFontFamily,
         fontWeight = FontWeight.Light,
-        fontSize = 24.sp,
+        fontSize = 18.sp,
         lineHeight = 28.sp,
         letterSpacing = 0.sp
     ),
-    labelSmall = TextStyle(
-        fontFamily = FontFamily.Default,
+    labelLarge = TextStyle(
+        fontFamily = MulishFontFamily,
         fontWeight = FontWeight.Bold,
-        fontSize = 24.sp,
+        fontSize = 17.sp,
         lineHeight = 16.sp,
         letterSpacing = 0.5.sp
+    ),
+    labelSmall = TextStyle(
+        fontFamily = MulishFontFamily,
+        fontWeight = FontWeight.Light,
+        fontSize = 14.sp,
+        lineHeight = 28.sp,
+        letterSpacing = 0.sp
     )
 )
