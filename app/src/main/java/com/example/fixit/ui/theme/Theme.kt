@@ -14,7 +14,7 @@ private val DarkColorScheme = darkColorScheme(
     background = DarkBackground,
     surface = DarkSurface,
     onPrimary = Color.White,
-    onSecondary = Color.Black,
+    onSecondary = Color.White,
     onBackground = DarkTextPrimary,
     onSurface = DarkTextSecondary
 )
@@ -25,7 +25,7 @@ private val LightColorScheme = lightColorScheme(
     error = ErrorRed,
     background = LightBackground,
     surface = LightSurface,
-    onPrimary = Color.White,
+    onPrimary = Color.Black,
     onSecondary = Color.Black,
     onBackground = LightTextPrimary,
     onSurface = LightTextSecondary
