@@ -3,7 +3,7 @@ package com.example.fixit.ui.theme
 import androidx.compose.ui.graphics.Color
 
 val BluePrimary = Color(0xFF007CFF)
-val BlueSecondary = Color(0xFF82BFFF)
+val BlueSecondary = Color(0xFF4EA4FF)
 val ErrorRed = Color(0xFFFF0000)
 
 
