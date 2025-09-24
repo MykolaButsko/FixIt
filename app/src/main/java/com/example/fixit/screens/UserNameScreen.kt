@@ -42,7 +42,7 @@ fun UserNameScreen(
 ) {
 
     var text by remember {
-        mutableStateOf("Enter your name...")
+        mutableStateOf("")
     }
 
     Column(
@@ -62,17 +62,20 @@ fun UserNameScreen(
 
         OutlinedTextField(
             value = text,
-            onValueChange = { newText ->
-                text = newText
+            onValueChange = { text = it },
+            placeholder = {
+                Text(
+                    text = stringResource(id = R.string.enter_your_name),
+                    style = FixItTypography.labelSmall
+                )
             },
-            placeholder = { Text(text = text) },
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(start = Dimens.paddingMedium, end = Dimens.paddingMedium),
             shape = RoundedCornerShape(Dimens.cornerShape),
             label = {
                 Text(
-                    text = "Name",
+                    text = stringResource(id = R.string.name),
                     style = FixItTypography.labelSmall
                 )
             },
