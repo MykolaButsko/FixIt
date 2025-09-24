@@ -4,6 +4,9 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import com.example.fixit.screens.CalendarScreen
+import com.example.fixit.screens.HomeScreen
+import com.example.fixit.screens.ProfileScreen
 import com.example.fixit.screens.UserNameScreen
 import com.example.fixit.screens.WelcomeScreen
 import com.example.fixit.screens.onboardingscreens.OnboardingScreen
@@ -24,6 +27,18 @@ fun FixItNavHost(navController: NavHostController) {
 
         composable(Screen.UserName.route) {
             UserNameScreen(navController)
+        }
+
+        composable(BottomNavItem.Home.route) {
+            HomeScreen()
+        }
+
+        composable(BottomNavItem.Calendar.route) {
+            CalendarScreen()
+        }
+
+        composable(BottomNavItem.Profile.route) {
+            ProfileScreen()
         }
     }
 }
