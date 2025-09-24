@@ -30,13 +30,16 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.navigation.NavHostController
 import com.example.fixit.R
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.Dimens
 import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
-fun UserNameScreen() {
+fun UserNameScreen(
+    navController: NavHostController
+) {
 
     var text by remember {
         mutableStateOf("Enter your name...")

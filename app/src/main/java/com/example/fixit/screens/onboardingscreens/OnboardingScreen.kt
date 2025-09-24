@@ -15,11 +15,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.ui.Alignment
+import androidx.navigation.NavHostController
 import com.example.fixit.ui.theme.Dimens
 import kotlinx.coroutines.launch
 
 @Composable
-fun OnboardingScreen() {
+fun OnboardingScreen(
+    navController: NavHostController
+) {
     val pages = listOf(
         OnboardingModel.FirstOnboardingScreen,
         OnboardingModel.SecondOnboardingScreen,
