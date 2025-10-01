@@ -1,4 +1,4 @@
-package com.example.fixit.screens
+package com.example.fixit.presentation.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement

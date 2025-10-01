@@ -1,4 +1,4 @@
-package com.example.fixit.screens.onboardingscreens
+package com.example.fixit.presentation.screens.onboardingscreens
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateDpAsState
