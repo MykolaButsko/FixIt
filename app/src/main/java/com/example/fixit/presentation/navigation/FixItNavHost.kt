@@ -1,4 +1,4 @@
-package com.example.fixit.navigation
+package com.example.fixit.presentation.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController
@@ -10,7 +10,6 @@ import com.example.fixit.presentation.screens.ProfileScreen
 import com.example.fixit.presentation.screens.UserNameScreen
 import com.example.fixit.presentation.screens.WelcomeScreen
 import com.example.fixit.presentation.screens.onboardingscreens.OnboardingScreen
-import com.example.fixit.presentation.screens.CalendarScreen
 
 @Composable
 fun FixItNavHost(navController: NavHostController) {

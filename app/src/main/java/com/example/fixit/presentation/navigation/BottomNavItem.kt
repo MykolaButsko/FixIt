@@ -1,4 +1,4 @@
-package com.example.fixit.navigation
+package com.example.fixit.presentation.navigation
 
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes

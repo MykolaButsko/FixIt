@@ -22,7 +22,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.navigation.NavHostController
 import com.example.fixit.R
-import com.example.fixit.navigation.Screen
+import com.example.fixit.presentation.navigation.Screen
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.Dimens
 import com.example.fixit.ui.theme.FixItTypography

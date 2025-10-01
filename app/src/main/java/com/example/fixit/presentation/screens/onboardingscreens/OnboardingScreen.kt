@@ -16,7 +16,7 @@ import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.ui.Alignment
 import androidx.navigation.NavHostController
-import com.example.fixit.navigation.Screen
+import com.example.fixit.presentation.navigation.Screen
 import com.example.fixit.ui.theme.Dimens
 import kotlinx.coroutines.launch
 
