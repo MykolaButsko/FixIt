@@ -9,14 +9,16 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextStyle
+import com.example.fixit.R
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.Dimens
 import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
 fun ButtonUI(
-    text: String = "Next",
+    text: String = stringResource(R.string.next_button),
     backgroundColor: Color = BluePrimary,
     textColor: Color = Color.White,
     textStyle: TextStyle = FixItTypography.labelLarge,
