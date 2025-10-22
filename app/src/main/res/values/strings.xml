@@ -22,4 +22,12 @@
     <string name="nav_home">Home</string>
     <string name="nav_calendar">Calendar</string>
     <string name="nav_profile">Profile</string>
+
+    <string name="next_button">Next</string>
+    <string name="delete_button">Delete</string>
+    <string name="save_button">Save</string>
+
+    <string name="add_task">Add task</string>
+    <string name="title">Title…</string>
+    <string name="description">Description…</string>
 </resources>
