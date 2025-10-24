@@ -4,6 +4,9 @@ import android.content.Context
 import androidx.room.Room
 import com.example.fixit.data.db.AppDatabase
 import com.example.fixit.data.db.TaskDao
+import com.example.fixit.data.repository.TaskRepositoryImpl
+import com.example.fixit.domain.repository.TaskRepository
+import dagger.Binds
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -30,4 +33,13 @@ object TaskModule {
             "task_database"
         ).fallbackToDestructiveMigration().build()
     }
+}
+
+@Module
+@InstallIn(SingletonComponent::class)
+abstract class RepositoryModule {
+    @Binds
+    abstract fun bindTaskRepository(
+        impl: TaskRepositoryImpl
+    ): TaskRepository
 }
