@@ -32,4 +32,15 @@ class HomeViewModel @Inject constructor(
             }
         }
     }
+
+    fun onEvent(event: TaskEvent) {
+        when (event) {
+            is TaskEvent.Complete -> {
+                viewModelScope.launch {
+                    taskUseCases.toggleCompleteTask(task = event.taskItem)
+                    getTasks()
+                }
+            }
+        }
+    }
 }
