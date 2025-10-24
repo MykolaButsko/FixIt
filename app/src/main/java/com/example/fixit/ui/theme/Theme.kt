@@ -16,7 +16,8 @@ private val DarkColorScheme = darkColorScheme(
     onPrimary = Color.White,
     onSecondary = Color.White,
     onBackground = DarkTextPrimary,
-    onSurface = DarkTextSecondary
+    onSurface = DarkTextSecondary,
+    onPrimaryContainer = DarkAddAndEditTaskCard
 )
 
 private val LightColorScheme = lightColorScheme(
@@ -28,7 +29,8 @@ private val LightColorScheme = lightColorScheme(
     onPrimary = Color.Black,
     onSecondary = Color.Black,
     onBackground = LightTextPrimary,
-    onSurface = LightTextSecondary
+    onSurface = LightTextSecondary,
+    onPrimaryContainer = LightAddAndEditTaskCard
 )
 
 @Composable
