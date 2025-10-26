@@ -35,7 +35,7 @@ fun BottomNavigationBar(
 
     NavigationBar(
         modifier = Modifier
-            .padding(start = Dimens.paddingSmall, end = Dimens.paddingSmall, bottom = Dimens.paddingExtraLarge)
+            .padding(Dimens.paddingExtraLarge)
             .clip(RoundedCornerShape(Dimens.cornerShape))
             .shadow(Dimens.shadowSmall, RoundedCornerShape(Dimens.cornerShape))
             .background(BluePrimary),
