@@ -13,7 +13,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.example.fixit.presentation.navigation.BottomNavItem
 import com.example.fixit.presentation.navigation.FixItNavHost
-import com.example.fixit.presentation.navigation.BottomNavigationBar
+import com.example.fixit.presentation.components.BottomNavigationBar
 import com.example.fixit.ui.theme.FixItTheme
 import dagger.hilt.android.AndroidEntryPoint
 

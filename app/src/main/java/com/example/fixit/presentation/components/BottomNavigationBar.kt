@@ -1,4 +1,4 @@
-package com.example.fixit.presentation.navigation
+package com.example.fixit.presentation.components
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.WindowInsets
@@ -18,6 +18,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.navigation.NavController
 import androidx.navigation.compose.currentBackStackEntryAsState
+import com.example.fixit.presentation.navigation.BottomNavItem
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.BlueSecondary
 import com.example.fixit.ui.theme.Dimens
