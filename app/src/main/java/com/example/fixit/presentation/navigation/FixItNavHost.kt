@@ -9,9 +9,9 @@ import androidx.navigation.navArgument
 import com.example.fixit.presentation.screens.CalendarScreen
 import com.example.fixit.presentation.screens.home.HomeScreen
 import com.example.fixit.presentation.screens.ProfileScreen
-import com.example.fixit.presentation.screens.UserNameScreen
-import com.example.fixit.presentation.screens.WelcomeScreen
-import com.example.fixit.presentation.screens.onboardingscreens.OnboardingScreen
+import com.example.fixit.presentation.screens.intro.UserNameScreen
+import com.example.fixit.presentation.screens.intro.WelcomeScreen
+import com.example.fixit.presentation.screens.intro.onboardingscreens.OnboardingScreen
 import com.example.fixit.presentation.screens.task_edit.TaskEditScreen
 
 @Composable
