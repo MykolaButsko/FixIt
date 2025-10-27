@@ -32,6 +32,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.navigation.NavHostController
 import com.example.fixit.R
+import com.example.fixit.presentation.navigation.BottomNavItem
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.Dimens
 import com.example.fixit.ui.theme.FixItTypography
@@ -97,7 +98,9 @@ fun UserNameScreen(
         Spacer(modifier = Modifier.height(Dimens.spaceExtraLarge))
 
         Button(
-            onClick = {},
+            onClick = {
+                navController.navigate(BottomNavItem.ROUTE_HOME)
+            },
             colors = ButtonDefaults.buttonColors(
                 containerColor = BluePrimary
             ),
