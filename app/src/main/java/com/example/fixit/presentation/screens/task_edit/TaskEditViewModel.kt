@@ -64,4 +64,78 @@ class TaskEditViewModel @Inject constructor(
 
     private val _eventFlow = MutableSharedFlow<UiEvent>()
     val eventFlow = _eventFlow.asSharedFlow()
+
+    fun onEvent(event: TaskEditEvent) {
+        when (event) {
+            is TaskEditEvent.EnteredTitle -> {
+                _state.value = _state.value.copy(
+                    taskItem = _state.value.taskItem.copy(
+                        title = event.value
+                    )
+                )
+            }
+
+
+            is TaskEditEvent.EnteredDescription -> {
+                _state.value = _state.value.copy(
+                    taskItem = _state.value.taskItem.copy(
+                        description = event.value
+                    )
+                )
+            }
+
+
+            is TaskEditEvent.ChangeTitleFocus -> {
+                val shouldTitleHintBeVisible =
+                    !event.focusState.isFocused && _state.value.taskItem.title.isBlank()
+                _state.value = _state.value.copy(
+                    isTitleHintVisible = shouldTitleHintBeVisible
+                )
+            }
+
+
+            is TaskEditEvent.ChangeDescriptionFocus -> {
+                val shouldDescriptionHintBeVisible =
+                    !event.focusState.isFocused && _state.value.taskItem.title.isBlank()
+                _state.value = _state.value.copy(
+                    isDescriptionHintVisible = shouldDescriptionHintBeVisible
+                )
+            }
+
+
+            is TaskEditEvent.SaveTask -> {
+                viewModelScope.launch(dispatcher + errorHandler) {
+
+
+                    if (currentTaskId != null) {
+                        taskUseCases.updateTask(_state.value.taskItem)
+                    } else {
+                        taskUseCases.addTask(
+                            _state.value.taskItem.copy(
+                                id = null
+                            )
+                        )
+                    }
+                    _eventFlow.emit(UiEvent.Save)
+                }
+            }
+
+
+            is TaskEditEvent.Delete -> {
+                viewModelScope.launch(dispatcher + errorHandler) {
+                    if (currentTaskId != null) {
+                        taskUseCases.deleteTask(_state.value.taskItem)
+                    }
+                    _eventFlow.emit(UiEvent.Back)
+                }
+            }
+
+
+            is TaskEditEvent.Back -> {
+                viewModelScope.launch(dispatcher + errorHandler) {
+                    _eventFlow.emit(UiEvent.Back)
+                }
+            }
+        }
+    }
 }
