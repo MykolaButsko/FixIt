@@ -5,7 +5,7 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import com.example.fixit.presentation.screens.CalendarScreen
-import com.example.fixit.presentation.screens.HomeScreen
+import com.example.fixit.presentation.screens.home.HomeScreen
 import com.example.fixit.presentation.screens.ProfileScreen
 import com.example.fixit.presentation.screens.UserNameScreen
 import com.example.fixit.presentation.screens.WelcomeScreen
@@ -30,7 +30,7 @@ fun FixItNavHost(navController: NavHostController) {
         }
 
         composable(BottomNavItem.Home.route) {
-            HomeScreen()
+            HomeScreen(navController)
         }
 
         composable(BottomNavItem.Calendar.route) {
