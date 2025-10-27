@@ -6,9 +6,9 @@ import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
-import com.example.fixit.presentation.screens.CalendarScreen
+import com.example.fixit.presentation.screens.calendar.CalendarScreen
 import com.example.fixit.presentation.screens.home.HomeScreen
-import com.example.fixit.presentation.screens.ProfileScreen
+import com.example.fixit.presentation.screens.profile.ProfileScreen
 import com.example.fixit.presentation.screens.intro.UserNameScreen
 import com.example.fixit.presentation.screens.intro.WelcomeScreen
 import com.example.fixit.presentation.screens.intro.onboardingscreens.OnboardingScreen
