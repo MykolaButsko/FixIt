@@ -29,6 +29,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.res.stringResource
 import com.example.fixit.R
+import com.example.fixit.presentation.navigation.Screen
 import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
@@ -42,7 +43,9 @@ fun HomeScreen(
     Scaffold(
         floatingActionButton = {
             FloatingActionButton(
-                onClick = {},
+                onClick = {
+                    navController.navigate(Screen.TASK_EDIT_SCREEN)
+                },
                 shape = CircleShape,
                 containerColor = BluePrimary
             ) {
@@ -86,7 +89,11 @@ fun HomeScreen(
                     onCompleteClick = {
                         homeViewModel.onEvent(TaskEvent.Complete(task))
                     },
-                    onCardClick = {}
+                    onCardClick = {
+                        navController.navigate(
+                            Screen.TaskEdit.route + "?taskId=${task.id}"
+                        )
+                    }
                 )
             }
         }
