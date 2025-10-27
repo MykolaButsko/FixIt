@@ -2,14 +2,17 @@ package com.example.fixit.presentation.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import androidx.navigation.navArgument
 import com.example.fixit.presentation.screens.CalendarScreen
 import com.example.fixit.presentation.screens.home.HomeScreen
 import com.example.fixit.presentation.screens.ProfileScreen
 import com.example.fixit.presentation.screens.UserNameScreen
 import com.example.fixit.presentation.screens.WelcomeScreen
 import com.example.fixit.presentation.screens.onboardingscreens.OnboardingScreen
+import com.example.fixit.presentation.screens.task_edit.TaskEditScreen
 
 @Composable
 fun FixItNavHost(navController: NavHostController) {
@@ -31,6 +34,17 @@ fun FixItNavHost(navController: NavHostController) {
 
         composable(BottomNavItem.Home.route) {
             HomeScreen(navController)
+        }
+
+        composable(Screen.TaskEdit.route + "?taskId={taskId}",
+            arguments = listOf(
+                navArgument("taskId") {
+                    type = NavType.IntType
+                    defaultValue = -1
+                }
+            )
+        ) {
+            TaskEditScreen(navController)
         }
 
         composable(BottomNavItem.Calendar.route) {
