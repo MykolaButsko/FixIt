@@ -1,5 +1,7 @@
 package com.example.fixit.presentation.screens.home
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -11,6 +13,7 @@ import androidx.compose.material.icons.filled.Add
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -20,8 +23,13 @@ import com.example.fixit.presentation.screens.home.components.TaskCard
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.Dimens
 import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.res.stringResource
+import com.example.fixit.R
+import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
 fun HomeScreen(
@@ -47,6 +55,19 @@ fun HomeScreen(
         }
     ) { innerPadding ->
 
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(Dimens.paddingLarge),
+            horizontalAlignment = Alignment.Start
+        ) {
+            Text(
+                text = stringResource(R.string.tasks),
+                style = FixItTypography.bodyLarge,
+                color = MaterialTheme.colorScheme.onBackground
+            )
+        }
+
         LazyColumn(
             modifier = Modifier
                 .fillMaxSize()
@@ -55,13 +76,16 @@ fun HomeScreen(
             contentPadding = PaddingValues(
                 top = Dimens.paddingSmall,
                 bottom = Dimens.paddingMedium
-            )
+            ),
+            verticalArrangement = Arrangement.spacedBy(Dimens.spaceMedium)
         ) {
             items(state.tasks) { task ->
                 TaskCard(
                     taskItem = task,
                     modifier = Modifier.fillMaxWidth(),
-                    onCompleteClick = {},
+                    onCompleteClick = {
+                        homeViewModel.onEvent(TaskEvent.Complete(task))
+                    },
                     onCardClick = {}
                 )
             }
