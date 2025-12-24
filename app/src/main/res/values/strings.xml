@@ -1,3 +1,35 @@
 <resources>
     <string name="app_name">FixIt</string>
+
+    <string name="welcome_title">Welcome to FixIt!</string>
+    <string name="welcome_subtitle">Keep all household chores under control.</string>
+    <string name="welcome_button">Get Started</string>
+
+    <string name="onboarding_title1">Accounts under control</string>
+    <string name="onboarding_description1">Get reminders on time and without stress</string>
+
+    <string name="onboarding_title2">Home repairs made easy</string>
+    <string name="onboarding_description2">Don\'t miss important household tasks</string>
+
+    <string name="onboarding_title3">Daily cleaning</string>
+    <string name="onboarding_description3">Keep your home tidy quickly and easily</string>
+
+    <string name="your_name_screen">What is your name?</string>
+    <string name="enter_your_name">Enter your name…</string>
+    <string name="name">Name</string>
+    <string name="your_name_screen_button">Let\'s Go</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="next_button">Next</string>
+    <string name="delete_button">Delete</string>
+    <string name="save_button">Save</string>
+
+    <string name="add_task">Add task</string>
+    <string name="title">Title…</string>
+    <string name="description">Description…</string>
+
+    <string name="tasks">Tasks</string>
 </resources>
