@@ -2,4 +2,11 @@
 <resources>
 
     <style name="Theme.FixIt" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.FixIt.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#121212</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/avd_logo_for_splash_screen</item>
+        <item name="postSplashScreenTheme">@style/Theme.FixIt</item>
+    </style>
+
 </resources>
