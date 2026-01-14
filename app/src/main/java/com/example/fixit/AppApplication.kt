@@ -1,4 +1,4 @@
-package com.example.fixit.data.di
+package com.example.fixit
 
 import android.app.Application
 import dagger.hilt.android.HiltAndroidApp
