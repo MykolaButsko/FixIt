@@ -1,0 +1,60 @@
+<animated-vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:name="vector"
+            android:width="288dp"
+            android:height="288dp"
+            android:viewportWidth="288"
+            android:viewportHeight="288">
+            <group
+                android:name="group"
+                android:pivotX="144"
+                android:pivotY="144"
+                android:scaleX="0.85"
+                android:scaleY="0.85">
+                <path
+                    android:name="path"
+                    android:pathData="M 144 54 C 120.14 54 97.232 63.489 80.36 80.36 C 63.489 97.232 54 120.14 54 144 C 54 167.86 63.489 190.768 80.36 207.64 C 97.232 224.511 120.14 234 144 234 C 167.86 234 190.768 224.511 207.64 207.64 C 224.511 190.768 234 167.86 234 144 C 234 120.14 224.511 97.232 207.64 80.36 C 190.768 63.489 167.86 54 144 54 Z"
+                    android:fillColor="#34c85a"
+                    android:strokeWidth="1"/>
+                <path
+                    android:name="path_1"
+                    android:pathData="M 185.247 103.195 L 126.501 167.466 L 102.753 141.49 C 99.835 138.301 95.108 138.299 92.189 141.492 C 89.27 144.686 89.27 149.859 92.189 153.052 L 121.22 184.808 C 122.678 186.402 124.59 187.2 126.501 187.2 C 128.412 187.2 130.328 186.402 131.786 184.806 C 131.791 184.799 131.794 184.792 131.802 184.784 L 195.81 114.753 C 198.73 111.562 198.73 106.385 195.81 103.195 C 192.893 100.002 188.162 100.002 185.247 103.195 Z"
+                    android:fillColor="#ffffff"
+                    android:strokeWidth="1"/>
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="group">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:propertyName="scaleX"
+                    android:startOffset="200"
+                    android:duration="500"
+                    android:valueFrom="0"
+                    android:valueTo="0.85"
+                    android:valueType="floatType"
+                    android:interpolator="@android:anim/overshoot_interpolator"/>
+                <objectAnimator
+                    android:propertyName="scaleY"
+                    android:startOffset="200"
+                    android:duration="500"
+                    android:valueFrom="0"
+                    android:valueTo="0.85"
+                    android:valueType="floatType"
+                    android:interpolator="@android:anim/overshoot_interpolator"/>
+                <objectAnimator
+                    android:propertyName="rotation"
+                    android:startOffset="6"
+                    android:duration="594"
+                    android:valueFrom="0"
+                    android:valueTo="360"
+                    android:valueType="floatType"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"/>
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>
