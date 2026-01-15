@@ -13,19 +13,19 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.navigation.NavController
 import androidx.navigation.compose.currentBackStackEntryAsState
-import com.example.fixit.presentation.navigation.BottomNavItem
+import com.example.fixit.presentation.navigation.NavigationBarItem
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.BlueSecondary
 import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
-fun BottomNavigationBar(
+fun NavigationBar(
     navController: NavController
 ) {
     val items = listOf(
-        BottomNavItem.Home,
-        BottomNavItem.Calendar,
-        BottomNavItem.Profile
+        NavigationBarItem.Home,
+        NavigationBarItem.Calendar,
+        NavigationBarItem.Profile
     )
 
     NavigationBar(

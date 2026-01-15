@@ -32,7 +32,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.navigation.NavHostController
 import com.example.fixit.R
-import com.example.fixit.presentation.navigation.BottomNavItem
+import com.example.fixit.presentation.navigation.NavigationBarItem
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.Dimens
 import com.example.fixit.ui.theme.FixItTypography
@@ -67,7 +67,7 @@ fun UserNameScreen(
             placeholder = {
                 Text(
                     text = stringResource(id = R.string.enter_your_name),
-                    style = FixItTypography.labelSmall
+                    style = FixItTypography.labelMedium
                 )
             },
             modifier = Modifier
@@ -77,7 +77,7 @@ fun UserNameScreen(
             label = {
                 Text(
                     text = stringResource(id = R.string.name),
-                    style = FixItTypography.labelSmall
+                    style = FixItTypography.labelMedium
                 )
             },
             leadingIcon = {
@@ -99,7 +99,7 @@ fun UserNameScreen(
 
         Button(
             onClick = {
-                navController.navigate(BottomNavItem.ROUTE_HOME)
+                navController.navigate(NavigationBarItem.ROUTE_HOME)
             },
             colors = ButtonDefaults.buttonColors(
                 containerColor = BluePrimary

@@ -32,7 +32,7 @@ fun FixItNavHost(navController: NavHostController) {
             UserNameScreen(navController)
         }
 
-        composable(BottomNavItem.Home.route) {
+        composable(NavigationBarItem.Home.route) {
             HomeScreen(navController)
         }
 
@@ -47,11 +47,11 @@ fun FixItNavHost(navController: NavHostController) {
             TaskEditScreen(navController)
         }
 
-        composable(BottomNavItem.Calendar.route) {
+        composable(NavigationBarItem.Calendar.route) {
             CalendarScreen()
         }
 
-        composable(BottomNavItem.Profile.route) {
+        composable(NavigationBarItem.Profile.route) {
             ProfileScreen()
         }
     }

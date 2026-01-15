@@ -4,7 +4,7 @@ import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import com.example.fixit.R
 
-sealed class BottomNavItem(
+sealed class NavigationBarItem(
     @StringRes val titleRes: Int,
     @DrawableRes val iconRes: Int,
     val route: String
@@ -16,19 +16,19 @@ sealed class BottomNavItem(
         const val ROUTE_PROFILE = "profile"
     }
 
-    data object Home : BottomNavItem(
+    data object Home : NavigationBarItem(
         titleRes = R.string.nav_home,
         iconRes = R.drawable.ic_home,
         route = ROUTE_HOME
     )
 
-    data object Calendar : BottomNavItem(
+    data object Calendar : NavigationBarItem(
         titleRes = R.string.nav_calendar,
         iconRes = R.drawable.ic_calendar,
         route = ROUTE_CALENDAR
     )
 
-    data object Profile : BottomNavItem(
+    data object Profile : NavigationBarItem(
         titleRes = R.string.nav_profile,
         iconRes = R.drawable.ic_profile,
         route = ROUTE_PROFILE
