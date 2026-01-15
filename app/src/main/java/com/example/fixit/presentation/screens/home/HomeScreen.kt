@@ -75,7 +75,7 @@ fun HomeScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
-                .padding(horizontal = Dimens.paddingSmall),
+                .padding(horizontal = Dimens.paddingMedium),
             contentPadding = PaddingValues(
                 top = Dimens.paddingSmall,
                 bottom = Dimens.paddingMedium
