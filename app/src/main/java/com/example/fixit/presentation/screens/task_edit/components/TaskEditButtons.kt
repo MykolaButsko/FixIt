@@ -13,15 +13,15 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextStyle
 import com.example.fixit.R
 import com.example.fixit.ui.theme.Dimens
-import com.example.fixit.ui.theme.ErrorRed
 import com.example.fixit.ui.theme.FixItTypography
 import com.example.fixit.ui.theme.Green
+import com.example.fixit.ui.theme.Red
 
 @Composable
 fun DeleteButton(
     onDeleteClick: () -> Unit,
     text: String = stringResource(R.string.delete_button),
-    backgroundColor: Color = ErrorRed,
+    backgroundColor: Color = Red,
     textColor: Color = Color.White,
     textStyle: TextStyle = FixItTypography.labelLarge,
 ) {

@@ -4,7 +4,7 @@ import androidx.compose.ui.graphics.Color
 
 val BluePrimary = Color(0xFF007CFF)
 val BlueSecondary = Color(0xFF4EA4FF)
-val ErrorRed = Color(0xFFFF0000)
+val Red = Color(0xFFB42F2F)
 val Green = Color(0xFF34C85A)
 
 val LightBackground = Color(0xFFF5F5F5)
