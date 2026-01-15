@@ -1,4 +1,4 @@
-package com.example.fixit.presentation.screens.intro.onboardingscreens
+package com.example.fixit.presentation.screens.intro.onboardingscreens.components
 
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.width
