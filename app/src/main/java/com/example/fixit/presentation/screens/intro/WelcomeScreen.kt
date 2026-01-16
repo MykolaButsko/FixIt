@@ -25,7 +25,6 @@ import com.example.fixit.R
 import com.example.fixit.presentation.navigation.Screen
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.Dimens
-import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
 fun WelcomeScreen(
@@ -47,7 +46,7 @@ fun WelcomeScreen(
 
         Text(
             text = stringResource(id = R.string.welcome_title),
-            style = FixItTypography.bodyLarge,
+            style = MaterialTheme.typography.titleMedium,
             color = MaterialTheme.colorScheme.onBackground
         )
 
@@ -55,7 +54,7 @@ fun WelcomeScreen(
 
         Text(
             text = stringResource(R.string.welcome_subtitle),
-            style = FixItTypography.bodyMedium,
+            style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onBackground,
             textAlign = TextAlign.Center,
             modifier = Modifier
@@ -77,7 +76,7 @@ fun WelcomeScreen(
         ) {
             Text(
                 text = stringResource(id = R.string.welcome_button),
-                style = FixItTypography.labelLarge,
+                style = MaterialTheme.typography.labelMedium,
                 color = Color.White
             )
         }

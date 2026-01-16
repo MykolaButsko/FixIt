@@ -2,6 +2,7 @@ package com.example.fixit.presentation.components
 
 import androidx.compose.foundation.background
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationBarItemDefaults
@@ -16,7 +17,6 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import com.example.fixit.presentation.navigation.NavigationBarItem
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.BlueSecondary
-import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
 fun NavigationBar(
@@ -46,7 +46,7 @@ fun NavigationBar(
                 label = {
                     Text(
                         text = stringResource(id = item.titleRes),
-                        style = FixItTypography.labelSmall
+                        style = MaterialTheme.typography.labelSmall
                     )
                 },
                 colors = NavigationBarItemDefaults.colors(

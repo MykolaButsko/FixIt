@@ -30,7 +30,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.res.stringResource
 import com.example.fixit.R
 import com.example.fixit.presentation.navigation.Screen
-import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
 fun HomeScreen(
@@ -66,7 +65,7 @@ fun HomeScreen(
         ) {
             Text(
                 text = stringResource(R.string.tasks),
-                style = FixItTypography.bodyLarge,
+                style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onBackground
             )
         }

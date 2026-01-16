@@ -16,7 +16,6 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import com.example.fixit.ui.theme.Dimens
-import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
 fun OnboardingItem(
@@ -44,7 +43,7 @@ fun OnboardingItem(
                 .fillMaxWidth()
                 .padding(start = Dimens.paddingMedium, end = Dimens.paddingMedium),
             textAlign = TextAlign.Center,
-            style = FixItTypography.bodyLarge,
+            style = MaterialTheme.typography.titleMedium,
             color = MaterialTheme.colorScheme.onBackground
         )
 
@@ -56,7 +55,7 @@ fun OnboardingItem(
                 .fillMaxWidth()
                 .padding(start = Dimens.paddingMedium, end = Dimens.paddingMedium),
             textAlign = TextAlign.Center,
-            style = FixItTypography.bodyMedium,
+            style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onBackground
         )
     }

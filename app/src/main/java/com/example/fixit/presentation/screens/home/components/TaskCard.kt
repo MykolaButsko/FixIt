@@ -15,7 +15,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import com.example.fixit.domain.model.TaskItem
 import com.example.fixit.ui.theme.Dimens
-import com.example.fixit.ui.theme.FixItTypography
 import com.example.fixit.ui.theme.Green
 import androidx.compose.material3.Text
 import androidx.compose.ui.Alignment
@@ -53,7 +52,7 @@ fun TaskCard(
 
             Text(
                 text = taskItem.title,
-                style = FixItTypography.bodyLarge,
+                style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onBackground,
                 overflow = TextOverflow.Ellipsis
             )
@@ -74,7 +73,7 @@ fun TaskCard(
             ) {
                 Text(
                     text = taskItem.description,
-                    style = FixItTypography.bodyMedium,
+                    style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onBackground,
                     overflow = TextOverflow.Ellipsis
                 )

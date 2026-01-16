@@ -35,7 +35,6 @@ import com.example.fixit.R
 import com.example.fixit.presentation.navigation.NavigationBarItem
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.Dimens
-import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
 fun UserNameScreen(
@@ -55,7 +54,7 @@ fun UserNameScreen(
     ) {
         Text(
             text = stringResource(id = R.string.your_name_screen),
-            style = FixItTypography.bodyLarge,
+            style = MaterialTheme.typography.titleMedium,
             color = MaterialTheme.colorScheme.onBackground
         )
 
@@ -67,7 +66,7 @@ fun UserNameScreen(
             placeholder = {
                 Text(
                     text = stringResource(id = R.string.enter_your_name),
-                    style = FixItTypography.labelMedium
+                    style = MaterialTheme.typography.labelMedium
                 )
             },
             modifier = Modifier
@@ -77,7 +76,7 @@ fun UserNameScreen(
             label = {
                 Text(
                     text = stringResource(id = R.string.name),
-                    style = FixItTypography.labelMedium
+                    style = MaterialTheme.typography.labelMedium
                 )
             },
             leadingIcon = {
@@ -86,10 +85,11 @@ fun UserNameScreen(
                     contentDescription = null
                 )
             },
-            textStyle = FixItTypography.labelSmall,
+            textStyle = MaterialTheme.typography.labelMedium,
             colors = TextFieldDefaults.colors(
                 focusedContainerColor = Color.Transparent,
-                unfocusedContainerColor = Color.Transparent
+                unfocusedContainerColor = Color.Transparent,
+                focusedTextColor = MaterialTheme.colorScheme.onBackground
             ),
             singleLine = true,
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Text)
@@ -110,7 +110,7 @@ fun UserNameScreen(
         ) {
             Text(
                 text = stringResource(id = R.string.your_name_screen_button),
-                style = FixItTypography.labelLarge,
+                style = MaterialTheme.typography.labelMedium,
                 color = Color.White
             )
         }
