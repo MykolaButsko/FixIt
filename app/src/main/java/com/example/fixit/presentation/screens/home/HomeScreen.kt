@@ -66,8 +66,7 @@ fun HomeScreen(
         ) {
             Text(
                 text = stringResource(R.string.tasks),
-                style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.onBackground
+                style = MaterialTheme.typography.titleMedium
             )
         }
 

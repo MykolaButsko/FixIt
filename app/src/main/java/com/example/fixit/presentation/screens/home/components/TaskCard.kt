@@ -53,7 +53,6 @@ fun TaskCard(
             Text(
                 text = taskItem.title,
                 style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.onBackground,
                 overflow = TextOverflow.Ellipsis
             )
         }
@@ -74,7 +73,6 @@ fun TaskCard(
                 Text(
                     text = taskItem.description,
                     style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onBackground,
                     overflow = TextOverflow.Ellipsis
                 )
             }

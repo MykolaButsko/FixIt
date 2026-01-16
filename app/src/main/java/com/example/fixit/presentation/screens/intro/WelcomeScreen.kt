@@ -47,8 +47,7 @@ fun WelcomeScreen(
 
         Text(
             text = stringResource(id = R.string.welcome_title),
-            style = MaterialTheme.typography.titleMedium,
-            color = MaterialTheme.colorScheme.onBackground
+            style = MaterialTheme.typography.titleMedium
         )
 
         Spacer(modifier = Modifier.height(Dimens.spaceMedium))
@@ -56,7 +55,6 @@ fun WelcomeScreen(
         Text(
             text = stringResource(R.string.welcome_subtitle),
             style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onBackground,
             textAlign = TextAlign.Center,
             modifier = Modifier
                 .fillMaxWidth(0.8f)

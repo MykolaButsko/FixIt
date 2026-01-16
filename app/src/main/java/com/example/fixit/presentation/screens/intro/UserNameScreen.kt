@@ -55,8 +55,7 @@ fun UserNameScreen(
     ) {
         Text(
             text = stringResource(id = R.string.your_name_screen),
-            style = MaterialTheme.typography.titleMedium,
-            color = MaterialTheme.colorScheme.onBackground
+            style = MaterialTheme.typography.titleMedium
         )
 
         Spacer(modifier = Modifier.height(Dimens.spaceExtraLarge))

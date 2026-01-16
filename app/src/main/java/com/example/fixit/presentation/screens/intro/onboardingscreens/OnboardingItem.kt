@@ -44,8 +44,7 @@ fun OnboardingItem(
                 .fillMaxWidth()
                 .padding(start = Dimens.paddingMedium, end = Dimens.paddingMedium),
             textAlign = TextAlign.Center,
-            style = MaterialTheme.typography.titleMedium,
-            color = MaterialTheme.colorScheme.onBackground
+            style = MaterialTheme.typography.titleMedium
         )
 
         Spacer(modifier = Modifier.height(Dimens.spaceMedium))
@@ -56,8 +55,7 @@ fun OnboardingItem(
                 .fillMaxWidth()
                 .padding(start = Dimens.paddingMedium, end = Dimens.paddingMedium),
             textAlign = TextAlign.Center,
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onBackground
+            style = MaterialTheme.typography.bodyMedium
         )
     }
 }
