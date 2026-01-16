@@ -29,8 +29,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.res.stringResource
 import com.example.fixit.R
+import com.example.fixit.core.constants.ContentDescription
 import com.example.fixit.presentation.navigation.Screen
-import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
 fun HomeScreen(
@@ -51,7 +51,7 @@ fun HomeScreen(
             ) {
                 Icon(
                     imageVector = Icons.Default.Add,
-                    contentDescription = "Add task",
+                    contentDescription = ContentDescription.ADD_TASK,
                     tint = Color.White
                 )
             }
@@ -66,8 +66,7 @@ fun HomeScreen(
         ) {
             Text(
                 text = stringResource(R.string.tasks),
-                style = FixItTypography.bodyLarge,
-                color = MaterialTheme.colorScheme.onBackground
+                style = MaterialTheme.typography.titleMedium
             )
         }
 
@@ -75,7 +74,7 @@ fun HomeScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
-                .padding(horizontal = Dimens.paddingSmall),
+                .padding(horizontal = Dimens.paddingMedium),
             contentPadding = PaddingValues(
                 top = Dimens.paddingSmall,
                 bottom = Dimens.paddingMedium

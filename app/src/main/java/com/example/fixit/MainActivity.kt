@@ -12,9 +12,9 @@ import androidx.compose.ui.Modifier
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import com.example.fixit.presentation.navigation.BottomNavItem
+import com.example.fixit.presentation.navigation.NavigationBarItem
 import com.example.fixit.presentation.navigation.FixItNavHost
-import com.example.fixit.presentation.components.BottomNavigationBar
+import com.example.fixit.presentation.components.NavigationBar
 import com.example.fixit.ui.theme.FixItTheme
 import dagger.hilt.android.AndroidEntryPoint
 
@@ -33,15 +33,15 @@ class MainActivity : ComponentActivity() {
                 val currentDestination = navBackStackEntry?.destination
 
                 val bottomBarScreen = listOf(
-                    BottomNavItem.Home.route,
-                    BottomNavItem.Calendar.route,
-                    BottomNavItem.Profile.route
+                    NavigationBarItem.Home.route,
+                    NavigationBarItem.Calendar.route,
+                    NavigationBarItem.Profile.route
                 )
 
                 Scaffold(
                     bottomBar = {
                         if (currentDestination?.route in bottomBarScreen) {
-                            BottomNavigationBar(navController)
+                            NavigationBar(navController)
                         }
                     }
                 ) { innerPadding ->

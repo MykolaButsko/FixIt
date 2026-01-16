@@ -30,10 +30,10 @@ import androidx.navigation.NavController
 import kotlinx.coroutines.flow.collectLatest
 import com.example.fixit.ui.theme.Dimens
 import com.example.fixit.R
+import com.example.fixit.core.constants.ContentDescription
 import com.example.fixit.presentation.screens.task_edit.components.DeleteButton
 import com.example.fixit.presentation.screens.task_edit.components.HintTextField
 import com.example.fixit.presentation.screens.task_edit.components.SaveButton
-import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
 fun TaskEditScreen(
@@ -84,7 +84,7 @@ fun TaskEditScreen(
                 }) {
                     Icon(
                         imageVector = Icons.AutoMirrored.Filled.KeyboardArrowLeft,
-                        contentDescription = "Back",
+                        contentDescription = ContentDescription.BACK,
                         tint = MaterialTheme.colorScheme.onBackground,
                         modifier = Modifier.size(Dimens.buttonSize)
                     )
@@ -92,7 +92,7 @@ fun TaskEditScreen(
 
                 Text(
                     text = stringResource(R.string.add_task),
-                    style = FixItTypography.bodyLarge,
+                    style = MaterialTheme.typography.titleMedium,
                     color = MaterialTheme.colorScheme.onBackground
                 )
             }
@@ -108,8 +108,7 @@ fun TaskEditScreen(
                 onFocusChange = {
                     viewModel.onEvent(TaskEditEvent.ChangeTitleFocus(it))
                 },
-                isHintVisible = state.isTitleHintVisible,
-                singleLine = true
+                singleLine = false
             )
 
             Spacer(modifier = Modifier.height(Dimens.spaceMedium))
@@ -123,16 +122,14 @@ fun TaskEditScreen(
                 onFocusChange = {
                     viewModel.onEvent(TaskEditEvent.ChangeDescriptionFocus(it))
                 },
-                isHintVisible = state.isDescriptionHintVisible,
-                singleLine = true
+                singleLine = false
             )
 
+            Spacer(modifier = Modifier.height(Dimens.spaceExtraLarge))
+
             Row(
-                verticalAlignment = Alignment.Bottom,
                 horizontalArrangement = Arrangement.SpaceBetween,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(Dimens.paddingMedium)
+                modifier = Modifier.fillMaxWidth()
             ) {
                 DeleteButton(
                     onDeleteClick = {

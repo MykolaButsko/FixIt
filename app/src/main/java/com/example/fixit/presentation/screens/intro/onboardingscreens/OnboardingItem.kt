@@ -15,8 +15,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
+import com.example.fixit.core.constants.ContentDescription
 import com.example.fixit.ui.theme.Dimens
-import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
 fun OnboardingItem(
@@ -30,7 +30,7 @@ fun OnboardingItem(
 
         Image(
             painter = painterResource(page.iconRes),
-            contentDescription = null,
+            contentDescription = ContentDescription.ONBOARDING_ICON,
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(Dimens.paddingLarge)
@@ -44,8 +44,7 @@ fun OnboardingItem(
                 .fillMaxWidth()
                 .padding(start = Dimens.paddingMedium, end = Dimens.paddingMedium),
             textAlign = TextAlign.Center,
-            style = FixItTypography.bodyLarge,
-            color = MaterialTheme.colorScheme.onBackground
+            style = MaterialTheme.typography.titleMedium
         )
 
         Spacer(modifier = Modifier.height(Dimens.spaceMedium))
@@ -56,8 +55,7 @@ fun OnboardingItem(
                 .fillMaxWidth()
                 .padding(start = Dimens.paddingMedium, end = Dimens.paddingMedium),
             textAlign = TextAlign.Center,
-            style = FixItTypography.bodyMedium,
-            color = MaterialTheme.colorScheme.onBackground
+            style = MaterialTheme.typography.bodyMedium
         )
     }
 }

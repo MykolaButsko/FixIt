@@ -22,10 +22,10 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.navigation.NavHostController
 import com.example.fixit.R
+import com.example.fixit.core.constants.ContentDescription
 import com.example.fixit.presentation.navigation.Screen
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.Dimens
-import com.example.fixit.ui.theme.FixItTypography
 
 @Composable
 fun WelcomeScreen(
@@ -40,23 +40,21 @@ fun WelcomeScreen(
     ) {
         Image(
             painter = painterResource(id = R.drawable.ic_done_checking),
-            contentDescription = "home_settings"
+            contentDescription = ContentDescription.WELCOME_ICON
         )
 
         Spacer(modifier = Modifier.height(Dimens.spaceHuge))
 
         Text(
             text = stringResource(id = R.string.welcome_title),
-            style = FixItTypography.bodyLarge,
-            color = MaterialTheme.colorScheme.onBackground
+            style = MaterialTheme.typography.titleMedium
         )
 
         Spacer(modifier = Modifier.height(Dimens.spaceMedium))
 
         Text(
             text = stringResource(R.string.welcome_subtitle),
-            style = FixItTypography.bodyMedium,
-            color = MaterialTheme.colorScheme.onBackground,
+            style = MaterialTheme.typography.bodyMedium,
             textAlign = TextAlign.Center,
             modifier = Modifier
                 .fillMaxWidth(0.8f)
@@ -77,7 +75,7 @@ fun WelcomeScreen(
         ) {
             Text(
                 text = stringResource(id = R.string.welcome_button),
-                style = FixItTypography.labelLarge,
+                style = MaterialTheme.typography.labelMedium,
                 color = Color.White
             )
         }

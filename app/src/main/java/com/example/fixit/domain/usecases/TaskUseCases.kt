@@ -1,5 +1,6 @@
 package com.example.fixit.domain.usecases
 
+import com.example.fixit.core.constants.ErrorMessages
 import com.example.fixit.domain.model.TaskItem
 import com.example.fixit.domain.repository.TaskRepository
 import com.example.fixit.domain.util.InvalidTaskException
@@ -19,14 +20,14 @@ class TaskUseCases @Inject constructor(
 
     suspend fun addTask(task: TaskItem) {
         if (task.title.isBlank() || task.description.isBlank()) {
-            throw InvalidTaskException("Title and description must be populated")
+            throw InvalidTaskException(ErrorMessages.INVALID_TASK)
         }
         taskRepository.addTask(task)
     }
 
     suspend fun updateTask(task: TaskItem) {
         if (task.title.isBlank() || task.description.isBlank()) {
-            throw InvalidTaskException("Title and description must be populated")
+            throw InvalidTaskException(ErrorMessages.INVALID_TASK)
         }
         taskRepository.updateTask(task)
     }

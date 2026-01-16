@@ -10,7 +10,7 @@ import androidx.compose.ui.graphics.Color
 private val DarkColorScheme = darkColorScheme(
     primary = BluePrimary,
     secondary = BlueSecondary,
-    error = ErrorRed,
+    error = Red,
     background = DarkBackground,
     surface = DarkSurface,
     onPrimary = Color.White,
@@ -23,7 +23,7 @@ private val DarkColorScheme = darkColorScheme(
 private val LightColorScheme = lightColorScheme(
     primary = BluePrimary,
     secondary = BlueSecondary,
-    error = ErrorRed,
+    error = Red,
     background = LightBackground,
     surface = LightSurface,
     onPrimary = Color.Black,

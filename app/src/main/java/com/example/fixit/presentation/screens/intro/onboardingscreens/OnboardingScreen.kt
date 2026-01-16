@@ -17,6 +17,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.ui.Alignment
 import androidx.navigation.NavHostController
 import com.example.fixit.presentation.navigation.Screen
+import com.example.fixit.presentation.screens.intro.onboardingscreens.components.ButtonUI
+import com.example.fixit.presentation.screens.intro.onboardingscreens.components.IndicatorUI
 import com.example.fixit.ui.theme.Dimens
 import kotlinx.coroutines.launch
 

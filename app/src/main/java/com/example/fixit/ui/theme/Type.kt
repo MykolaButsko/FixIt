@@ -15,7 +15,6 @@ val provider = GoogleFont.Provider(
     certificates = R.array.com_google_android_gms_fonts_certs
 )
 
-
 val fontName = GoogleFont("Mulish")
 
 val MulishFontFamily = FontFamily(
@@ -26,12 +25,12 @@ val MulishFontFamily = FontFamily(
 
 // Set of Material typography styles to start with
 val FixItTypography = Typography(
-    bodyLarge = TextStyle(
+    titleMedium = TextStyle(
         fontFamily = MulishFontFamily,
         fontWeight = FontWeight.Bold,
         fontSize = 22.sp,
         lineHeight = 30.sp,
-        letterSpacing = 0.5.sp
+        letterSpacing = 0.25.sp
     ),
     bodyMedium = TextStyle(
         fontFamily = MulishFontFamily,
@@ -40,18 +39,18 @@ val FixItTypography = Typography(
         lineHeight = 28.sp,
         letterSpacing = 0.sp
     ),
-    labelLarge = TextStyle(
+    labelMedium = TextStyle(
         fontFamily = MulishFontFamily,
-        fontWeight = FontWeight.Bold,
-        fontSize = 17.sp,
-        lineHeight = 16.sp,
-        letterSpacing = 0.5.sp
+        fontWeight = FontWeight.Normal,
+        fontSize = 18.sp,
+        lineHeight = 28.sp,
+        letterSpacing = 0.sp
     ),
     labelSmall = TextStyle(
         fontFamily = MulishFontFamily,
         fontWeight = FontWeight.Light,
         fontSize = 14.sp,
-        lineHeight = 28.sp,
-        letterSpacing = 0.sp
+        lineHeight = 20.sp,
+        letterSpacing = 0.4.sp
     )
 )
