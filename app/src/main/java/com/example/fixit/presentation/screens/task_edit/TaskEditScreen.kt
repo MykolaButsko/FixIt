@@ -30,6 +30,7 @@ import androidx.navigation.NavController
 import kotlinx.coroutines.flow.collectLatest
 import com.example.fixit.ui.theme.Dimens
 import com.example.fixit.R
+import com.example.fixit.core.constants.ContentDescription
 import com.example.fixit.presentation.screens.task_edit.components.DeleteButton
 import com.example.fixit.presentation.screens.task_edit.components.HintTextField
 import com.example.fixit.presentation.screens.task_edit.components.SaveButton
@@ -83,7 +84,7 @@ fun TaskEditScreen(
                 }) {
                     Icon(
                         imageVector = Icons.AutoMirrored.Filled.KeyboardArrowLeft,
-                        contentDescription = "Back",
+                        contentDescription = ContentDescription.BACK,
                         tint = MaterialTheme.colorScheme.onBackground,
                         modifier = Modifier.size(Dimens.buttonSize)
                     )

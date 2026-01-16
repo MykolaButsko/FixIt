@@ -22,6 +22,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.navigation.NavHostController
 import com.example.fixit.R
+import com.example.fixit.core.constants.ContentDescription
 import com.example.fixit.presentation.navigation.Screen
 import com.example.fixit.ui.theme.BluePrimary
 import com.example.fixit.ui.theme.Dimens
@@ -39,7 +40,7 @@ fun WelcomeScreen(
     ) {
         Image(
             painter = painterResource(id = R.drawable.ic_done_checking),
-            contentDescription = "home_settings"
+            contentDescription = ContentDescription.WELCOME_ICON
         )
 
         Spacer(modifier = Modifier.height(Dimens.spaceHuge))

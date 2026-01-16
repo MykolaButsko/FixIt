@@ -15,6 +15,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
+import com.example.fixit.core.constants.ContentDescription
 import com.example.fixit.ui.theme.Dimens
 
 @Composable
@@ -29,7 +30,7 @@ fun OnboardingItem(
 
         Image(
             painter = painterResource(page.iconRes),
-            contentDescription = null,
+            contentDescription = ContentDescription.ONBOARDING_ICON,
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(Dimens.paddingLarge)

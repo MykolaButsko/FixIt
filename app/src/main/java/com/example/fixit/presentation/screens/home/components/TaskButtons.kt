@@ -11,6 +11,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.Stroke
+import com.example.fixit.core.constants.ContentDescription
 import com.example.fixit.ui.theme.Dimens
 
 @Composable
@@ -27,7 +28,7 @@ fun CompleteButton(
         if (completed) {
             Icon(
                 imageVector = Icons.Default.CheckCircle,
-                contentDescription = "Complete task",
+                contentDescription = ContentDescription.COMPLETE_TASK,
                 tint = color,
                 modifier = Modifier.size(Dimens.paddingExtraLarge)
             )

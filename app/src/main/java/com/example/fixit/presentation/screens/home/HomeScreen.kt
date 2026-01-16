@@ -29,6 +29,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.res.stringResource
 import com.example.fixit.R
+import com.example.fixit.core.constants.ContentDescription
 import com.example.fixit.presentation.navigation.Screen
 
 @Composable
@@ -50,7 +51,7 @@ fun HomeScreen(
             ) {
                 Icon(
                     imageVector = Icons.Default.Add,
-                    contentDescription = "Add task",
+                    contentDescription = ContentDescription.ADD_TASK,
                     tint = Color.White
                 )
             }
